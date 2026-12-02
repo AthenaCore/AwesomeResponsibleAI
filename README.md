@@ -886,6 +886,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 - [glassalpha](https://github.com/asibic/glassalpha) `Python`
 - [Systima Comply](https://github.com/systima-ai/comply) `TypeScript` `Systima`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) `TypeScript` - Records an AI agent's run from outside the process — the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes — and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs. Local files, nothing uploaded. Makes no compliance claim and has no tamper-evidence; it produces the underlying record, not an attestation about it.
+- [McpStamp Check](https://github.com/theluckystrike/mcpstamp-check) `TypeScript` - Open-source CLI and hosted MCP auditing server that verifies live Streamable HTTP handshakes, protocol version headers, tool annotations, and schema hygiene across Claude, ChatGPT, and Gemini. ([Web Checker](https://www.mcpstamp.com/check/))
 
 ### Causal Inference
 
