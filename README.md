@@ -503,6 +503,7 @@ Additionally, we recommend this [comprehensive, community-maintained index of Au
 
 ### Canada 🇨🇦
 
+- [Awesome OSFI](https://github.com/dwaynewyj/awesome-osfi) `MINERVA` - A curated list of guidelines, letters, bulletins and reports from Canada's financial regulator (OSFI), with its AI and model risk guidance in a section of its own.
 - [Algorithmic Impact Assessment tool](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html)
 - [Directive on Automated Decision-Making](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=32592)
 - [Directive on Privacy Practices](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=18309)
