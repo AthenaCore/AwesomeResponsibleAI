@@ -863,6 +863,7 @@ This subsection includes dedicated platforms, tools, and control planes for gove
 - [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) `Invariant Labs`
 - [LiteLLM](https://github.com/BerriAI/litellm) `liteLLM`
 - [Regulus](https://github.com/neul-labs/regulus) `Neul Labs`
+- [Roval](https://roval.ai) `Roval` - Governance platform for AI agents: an organization-wide registry where each agent is classified across four risk dimensions, certified against policy, and continuously monitored. Closed source, hosted; private beta.
 - [Singapore AI Governance Readiness Checklist](https://vyrwork.com/tools/singapore-ai-governance-readiness-checklist) `VYR` - Free evidence-oriented interactive checklist mapping IMDA's four agentic AI governance dimensions to 24 production-readiness prompts.
 - [ScopeBlind protect-mcp](https://github.com/ScopeBlind/scopeblind-gateway) `ScopeBlind`
 - [TrinityGuard](https://github.com/AI45Lab/TrinityGuard) `Shanghai Artificial Intelligence Laboratory` `AI45 Lab`
