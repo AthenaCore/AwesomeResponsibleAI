@@ -272,7 +272,7 @@ This section features a curated selection of data sets.
 - [The Stack](https://www.bigcode-project.org/docs/about/the-stack/)
 - [Open Ethics Data Passport](https://openethics.ai/oedp/) `Open Ethics`
 - [EU AI Act Obligation-to-Evidence Dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) `CC BY 4.0`
-- [Agentic AI Test Checklist 110](https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110) `CC BY 4.0`
+- [agentest](https://github.com/srpadmanabhuni/agentest) `Apache-2.0` - pytest for AI Agents, 165 tests, v3.9.0, no LLM judge required.
 
 If you are looking for public data sets for your project, this is a [curated collection](https://github.com/awesomedata/awesome-public-datasets).
 
