@@ -1227,6 +1227,7 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 - [Glaze](https://glaze.cs.uchicago.edu) `University of Chicago` `Tool`
 - [Ghost Font](https://www.mixfont.com/ghost-font) `Font`
 - [Nightshade](https://nightshade.cs.uchicago.edu) `University of Chicago` `Tool`
+- [pissoffAI](https://pissoffai.com) `Tool`
 - [Shieldfont](https://shieldfont.org)
 
 ### Policy as Code
