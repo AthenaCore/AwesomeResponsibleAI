@@ -1166,6 +1166,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [Selene Mini](https://github.com/atla-ai/selene-mini) `Python` `Atla`
 - [simple evals](https://github.com/openai/simple-evals) `Python` `OpenAI`
 - [SnitchBench](https://github.com/t3dotgg/SnitchBench) `Python`
+- [StudyArena](https://studyarena.com) - Public model rankings based on student votes in blind comparisons of answers to study questions.
 - [StrongREJECT jailbreak benchmark](https://github.com/dsbowen/strong_reject) `Python`
 - [SWE-bench Verified](https://www.swebench.com/verified.html) `Python`
 - [TealTiger](https://github.com/agentguard-ai/tealtiger) `Python` `TypeScript`
