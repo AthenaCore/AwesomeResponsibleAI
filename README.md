@@ -1326,6 +1326,7 @@ For consumers:
 - [CodeCarbon](https://github.com/mlco2/codecarbon) [Website](https://codecarbon.io) `Python`
 - [Computer Progress](https://www.computerprogress.com)
 - [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) `Python`
+- [Green AI Guide procurement criteria builder](https://greenai.guide/tools/ai-procurement/)
 - [Green Algorithms](https://www.green-algorithms.org)
 - [Impact Framework](https://if.greensoftware.foundation) `API`
 - [ML CO2 IMPACT](https://mlco2.github.io/impact/)
