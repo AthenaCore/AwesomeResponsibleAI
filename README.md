@@ -940,8 +940,10 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
  
 - [AI Act Companion](https://github.com/JKasteele/ai-act-companion) `Python`
 - [AI Act Skills](https://github.com/abk1969/ai-act-skills) `Skills` `Gemini` `Claude` `OpenAI`
+- [AI Register](https://harishindl.github.io/ai-register/) `JavaScript`
 - [EuConform](https://euconform.eu) `Python`
 - [eu-ai-act-checklist](https://github.com/GatisOzols/eu-ai-act-checklist) `Markdown` `Python` `JSON`
+- [MedTech AI Act Navigator](https://harishindl.github.io/medtech-ai-act-navigator/) `JavaScript`
 - [YRproject](https://yrproject.nl)
 
 ### Fairness
