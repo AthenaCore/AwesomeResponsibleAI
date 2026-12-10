@@ -421,6 +421,7 @@ This section features a curated selection of newsletters that keep you informed 
 - [ML Safety Newsletter](https://newsletter.mlsafety.org)
 - [Navigating AI Risks](https://www.navigatingrisks.ai)
 - [One Useful Thing](https://www.oneusefulthing.org)
+- [Synthetic Data News](https://syntheticdatanews.com)
 - [The AI Ethics Brief](https://brief.montrealethics.ai)
 - [The AI Evaluation Substack](https://aievaluation.substack.com)
 - [The EU AI Act Newsletter](https://artificialintelligenceact.substack.com)
