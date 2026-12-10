@@ -1284,6 +1284,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 - [Guardrails](https://github.com/guardrails-ai/guardrails) `Python` [Guardrails Hub](https://hub.guardrailsai.com)
 - [Model Inversion Attack ToolBox](https://github.com/ffhibnese/Model-Inversion-Attack-ToolBox) `Python`
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) `Python` `Amazon`
+- [Predict-then-Compile](https://github.com/sudheervallandas/predict-then-compile) `Python`
 - [Qwen3Guard](https://github.com/QwenLM/Qwen3Guard) `Python` `Alibaba`
 - [RAXE](https://github.com/raxe-ai/raxe-ce) `Python`
 - [Safety CLI](https://github.com/pyupio/safety) `Python`
