@@ -857,6 +857,7 @@ This subsection includes dedicated platforms, tools, and control planes for gove
 
 - [AAES](https://aaes.dev) `AAES` - Governance layer for enterprise AI agents: identity, human approvals, budgets, and sealed, offline-verifiable action records.
 - [Agent Governance Toolkit (AGT)](https://github.com/microsoft/agent-governance-toolkit) `Microsoft`
+- [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) `Agents Finance` - Free, no-sign-up web tool that turns an ERP, team size and amount limits into a permission matrix (read-only, propose and approve, auto under a cap, human-only) for AI agents in finance, with a ready-to-paste Claude, ChatGPT or Copilot guardrails prompt.
 - [Coral Server](https://github.com/Coral-Protocol/coral-server) `CoralOS`
 - [Context Forge](https://github.com/IBM/mcp-context-forge) `IBM`
 - [Cordum](https://github.com/cordum-io/cordum) `Cordum IO`
