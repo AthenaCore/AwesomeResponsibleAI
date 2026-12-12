@@ -1148,6 +1148,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) `Python`
 - [OffsetBias: Leveraging Debiased Data for Tuning Evaluators](https://github.com/ncsoft/offsetbias) `Python`
 - [opik](https://github.com/comet-ml/opik) `Comet` `Python`
+- [Paired Eval Ledger](https://github.com/vova12345678910/paired-eval-ledger) `Python`
 - [Petri](https://github.com/safety-research/petri) `Python`
 - [Phare LLM Benchmark](https://phare.giskard.ai) `Python` `Giskard AI`
 - [Phoenix](https://github.com/Arize-ai/phoenix) `Arize AI` `Python`
