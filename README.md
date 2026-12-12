@@ -889,6 +889,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 - [Systima Comply](https://github.com/systima-ai/comply) `TypeScript` `Systima`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) `TypeScript` - Records an AI agent's run from outside the process — the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes — and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs. Local files, nothing uploaded. Makes no compliance claim and has no tamper-evidence; it produces the underlying record, not an attestation about it.
 - [Paname](https://github.com/paname-lib/paname) `Python` `PANAME Consortium`
+- [Beacon](https://github.com/aigovops-foundation/aigovops-beacon) `Python` `AiGovOps Foundation` - Local scanner and verifier that turns AI use on a network into signed, checkable receipts.
 
 ### Causal Inference
 
