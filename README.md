@@ -1061,6 +1061,7 @@ New approaches are emerging to established protocol or methodology for conductin
 Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.github.io/prep-eval/) or [Evals-Consensus](https://evals-consensus.ai).
 
 - [AbsenceBench](https://github.com/harvey-fin/absence-bench) `Python`
+- [AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems](https://github.com/yagobski/agentleak) `Python` [IEEE Access](https://doi.org/10.1109/ACCESS.2026.3704541)
 - [AIluminate](https://mlcommons.org/ailuminate/)
 - [AI Wellbeing](https://www.ai-wellbeing.org) `CAIS`
 - [AlignEval: Making Evals Easy, Fun, and Semi-Automated](https://aligneval.com) [Motivation](https://eugeneyan.com/writing/aligneval/)
