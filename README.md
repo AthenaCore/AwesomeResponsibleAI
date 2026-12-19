@@ -568,7 +568,7 @@ Additionally,
 
 ### United Arab Emirates 🇦🇪
 
-- [AI Principles & Ethics/Ethical AI Toolkit](https://www.digitaldubai.ae/initiatives/ai-principles-ethics)
+- [AI Principles & Ethics/Ethical AI Toolkit](https://www.digitaldubai.ae/docs/default-source/ai-principles-resources/ai-ethics.pdf)
 
 ### United States 🇺🇸
 
