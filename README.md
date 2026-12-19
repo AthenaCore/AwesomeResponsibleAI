@@ -950,6 +950,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 - [Aequitas' Bias & Fairness Audit Toolkit](http://aequitas.dssg.io/) `Python`
 - [AI360 Toolkit](https://github.com/Trusted-AI/AIF360) `Python` `R` `IBM`
+- [autofit2](https://github.com/neospe/autofit2) `Python`
 - [dsld: Data Science Looks at Discrimination](https://cran.r-project.org/web/packages/dsld/index.html) `R`
 - [EDFfair: Explicitly Deweighted Features](https://github.com/matloff/EDFfair) `R`
 - [EquiPy](https://github.com/equilibration/equipy) `Python`
