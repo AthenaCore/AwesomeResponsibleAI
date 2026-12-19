@@ -274,6 +274,7 @@ This section features a curated selection of data sets.
 - [Open Ethics Data Passport](https://openethics.ai/oedp/) `Open Ethics`
 - [EU AI Act Obligation-to-Evidence Dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) `CC BY 4.0`
 - [AI Obligations Registry](https://aibusinesscore.com/en/registry) `CC BY 4.0`
+- [Australian SMB AI Automation & Privacy Act APP 1.7-1.9 Benchmark (2026)](https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026) `CC BY 4.0`
 
 If you are looking for public data sets for your project, this is a [curated collection](https://github.com/awesomedata/awesome-public-datasets).
 
@@ -289,6 +290,7 @@ This section features a curated selection of databases focused on tracking incid
 | [AI Hallucination Cases](https://www.damiencharlotin.com/hallucinations/) | N/A | Damien Charlotin | This database tracks legal decisions1  in cases where generative AI produced hallucinated content – typically fake citations, but also other types of arguments. | Deepfakes, Misinformation |
 | [AI Risk Repository](https://airisk.mit.edu) | [The AI Risk Repository: A Comprehensive Meta-Review, Database, and Taxonomy of Risks From Artificial Intelligence](https://arxiv.org/abs/2408.12622) | MIT | A comprehensive living database of over 1600 AI risks categorized by their cause and risk domain. | AI Risk |
 | [Deployer AI Risk Register (DARR)](https://www.airiskdeployer.org) | [Zenodo](https://doi.org/10.5281/zenodo.21223592) | MindXO | Canonical AI risks for organizations that deploy AI systems, consolidated from the MIT AI Risk Repository and crosswalked to ISO/IEC 42001, the EU AI Act, and MITRE ATLAS. Open data (CC BY 4.0); [source on GitHub](https://github.com/Myr-Aya/darr-deployer-ai-risk-register). | AI Risk |
+| [Lumiary](https://lumiary.ai/cases) | N/A | Lumiary | Sourced case studies of real enterprise generative-AI deployments, failures included. Every figure links to its named source, and the evidence standard is published on the [methodology page](https://lumiary.ai/methodology). | AI Deployments |
 | [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) | N/A | Continuum AI | An open database of real-world AI agent security incidents: 354 records from 2025 onward, each with at least one primary source, and each flagged for whether harm to a victim was confirmed (`real_harm`) and whether AI involvement is confirmed, disputed or unverified (`ai_involvement`), so demonstrations are kept apart from actual damage. Also covers agent-specific policy and regulation. Open data (CC BY 4.0), with JSON/CSV exports. | AI Agents, AI Security |
 | [Political Deepfakes Incidents Database](https://airtable.com/appOU03dlKuBdbmty/shrEkrIYINbrcKQ3z/tbleGYjNLn2D4Xfzs) | [Merging AI Incidents Research with Political Misinformation Research: Introducing the Political Deepfakes Incidents Database](https://arxiv.org/abs/2409.15319) | Purdue University | A collection of politically-salient deepfakes, encompassing synthetically-created videos, images, and less-sophisticated `cheapfakes.' | Deepfakes |
 
@@ -314,11 +316,13 @@ This section is under review and the rest of entries will be added to the table 
 ## Frameworks
 
 - [A Framework for Ethical Decision Making](https://www.scu.edu/ethics/ethics-resources/a-framework-for-ethical-decision-making/) `Markkula Center for Applied Ethics`
+- [Agent Manifest](https://agent-manifest-spec.org/) `Hernán Alfredo Capucci`
 - [Data Ethics Canvas](https://theodi.org/insights/tools/the-data-ethics-canvas-2021/) `Open Data Institute`
 - [Deon](https://deon.drivendata.org) `Python` `Drivendata`
 - [Ethics & Algorithms Toolkit](http://ethicstoolkit.ai)
 - [Open Ethics Transparency Protocol (OETP)](https://openethics.ai/oetp/) `Open Ethics`
 - [RAI Toolkit](https://rai.tradewindai.com) `US Department of Defense`
+- [AOGF — Agent Operations Governance Framework](https://github.com/AMPM-AIOPS-HQ/agent-operations-governance-framework) `AI agents` `AmPm AiOps`
 
 ## Institutes
 
@@ -504,6 +508,7 @@ Additionally, we recommend this [comprehensive, community-maintained index of Au
 
 ### Canada 🇨🇦
 
+- [Awesome OSFI](https://github.com/dwaynewyj/awesome-osfi) `MINERVA` - A curated list of guidelines, letters, bulletins and reports from Canada's financial regulator (OSFI), with its AI and model risk guidance in a section of its own.
 - [Algorithmic Impact Assessment tool](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html)
 - [Directive on Automated Decision-Making](https://www.tbs-sct.gc.ca/pol/doc-eng.aspx?id=32592)
 - [Directive on Privacy Practices](https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=18309)
@@ -567,7 +572,7 @@ Additionally,
 
 ### United Arab Emirates 🇦🇪
 
-- [AI Principles & Ethics/Ethical AI Toolkit](https://www.digitaldubai.ae/initiatives/ai-principles-ethics)
+- [AI Principles & Ethics/Ethical AI Toolkit](https://www.digitaldubai.ae/docs/default-source/ai-principles-resources/ai-ethics.pdf)
 
 ### United States 🇺🇸
 
@@ -883,10 +888,11 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 ### Audit
 
 - [AIR Blackbox](https://github.com/airblackbox/gateway) `Python` - Open-source EU AI Act compliance scanner and runtime trust layer for Python AI agents. HMAC-SHA256 tamper-evident audit chains, PII detection, and prompt injection blocking. Trust layers for LangChain, CrewAI, AutoGen, OpenAI, Google ADK, and Claude Agent SDK. ([Website](https://airblackbox.ai) | [PyPI](https://pypi.org/project/air-blackbox/))
-- [PRML / falsify](https://github.com/studio-11-co/falsify) `Python, JS, Go, Rust` `falsify` - Pre-Registered ML Manifest specification (CC BY 4.0). Commits an evaluation claim (metric, comparator, threshold, dataset hash, seed, producer identity) to a SHA-256 hash before the experiment runs. Tamper-evident audit trail; subcategory crosswalks for [EU AI Act Article 12](https://spec.falsify.dev/eu-ai-act/article-12/), [NIST AI RMF](https://spec.falsify.dev/nist-ai-rmf/), [ISO/IEC 42001](https://spec.falsify.dev/iso-42001/). Four byte-equivalent reference implementations across 21 conformance vectors. Zenodo DOI [10.5281/zenodo.20177839](https://doi.org/10.5281/zenodo.20177839), in [SchemaStore](https://www.schemastore.org/) catalog.
+- [PRML / falsify](https://github.com/falsify-dev/falsify) `Python, JS, Go, Rust` `falsify` - Pre-Registered ML Manifest specification (Community Specification License 1.0). Records an evaluation's pass criteria (metric, comparator, threshold, dataset hash, seed, producer identity) in a SHA-256-hashed manifest; the public registry can add an RFC 3161 timestamp, so anyone can later check whether a disclosed copy matches the recorded version. Subcategory crosswalks for [EU AI Act Article 12](https://spec.falsify.dev/eu-ai-act/article-12/), [NIST AI RMF](https://spec.falsify.dev/nist-ai-rmf/), [ISO/IEC 42001](https://spec.falsify.dev/iso-42001/). Four byte-equivalent reference implementations across 21 conformance vectors. Zenodo DOI [10.5281/zenodo.20177839](https://doi.org/10.5281/zenodo.20177839), in [SchemaStore](https://www.schemastore.org/) catalog.
 - [glassalpha](https://github.com/asibic/glassalpha) `Python`
 - [Systima Comply](https://github.com/systima-ai/comply) `TypeScript` `Systima`
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) `TypeScript` - Records an AI agent's run from outside the process — the verbatim model requests and responses, every tool call with its arguments, shell exit codes and file changes — and replays it offline so the recorded run can be re-executed and inspected rather than reconstructed from logs. Local files, nothing uploaded. Makes no compliance claim and has no tamper-evidence; it produces the underlying record, not an attestation about it.
+- [Paname](https://github.com/paname-lib/paname) `Python` `PANAME Consortium`
 
 ### Causal Inference
 
@@ -938,14 +944,17 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
  
 - [AI Act Companion](https://github.com/JKasteele/ai-act-companion) `Python`
 - [AI Act Skills](https://github.com/abk1969/ai-act-skills) `Skills` `Gemini` `Claude` `OpenAI`
+- [AI Register](https://harishindl.github.io/ai-register/) `JavaScript`
 - [EuConform](https://euconform.eu) `Python`
 - [eu-ai-act-checklist](https://github.com/GatisOzols/eu-ai-act-checklist) `Markdown` `Python` `JSON`
+- [MedTech AI Act Navigator](https://harishindl.github.io/medtech-ai-act-navigator/) `JavaScript`
 - [YRproject](https://yrproject.nl)
 
 ### Fairness
 
 - [Aequitas' Bias & Fairness Audit Toolkit](http://aequitas.dssg.io/) `Python`
 - [AI360 Toolkit](https://github.com/Trusted-AI/AIF360) `Python` `R` `IBM`
+- [autofit2](https://github.com/neospe/autofit2) `Python`
 - [dsld: Data Science Looks at Discrimination](https://cran.r-project.org/web/packages/dsld/index.html) `R`
 - [EDFfair: Explicitly Deweighted Features](https://github.com/matloff/EDFfair) `R`
 - [EquiPy](https://github.com/equilibration/equipy) `Python`
@@ -1059,6 +1068,7 @@ New approaches are emerging to established protocol or methodology for conductin
 Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.github.io/prep-eval/) or [Evals-Consensus](https://evals-consensus.ai).
 
 - [AbsenceBench](https://github.com/harvey-fin/absence-bench) `Python`
+- [AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems](https://github.com/yagobski/agentleak) `Python` [IEEE Access](https://doi.org/10.1109/ACCESS.2026.3704541)
 - [AIluminate](https://mlcommons.org/ailuminate/)
 - [AI Wellbeing](https://www.ai-wellbeing.org) `CAIS`
 - [AlignEval: Making Evals Easy, Fun, and Semi-Automated](https://aligneval.com) [Motivation](https://eugeneyan.com/writing/aligneval/)
@@ -1089,6 +1099,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [EdgeBench](https://edge-bench.org) `Python` `ByteDance Seed`
 - [evals](https://github.com/openai/evals) `Python` `OpenAI`
 - [EvalScope](https://github.com/modelscope/evalscope) `Python`
+- [EvalShift](https://github.com/evalshift/evalshift-cli) `Python`
 - [evmbench](https://paradigm.xyz/evmbench) `Python`
 - [Felony Benchmark](https://www.felonybench.com)
 - [FMBench](https://github.com/aws-samples/foundation-model-benchmarking-tool) `Python` `Amazon`
@@ -1145,6 +1156,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval) `Python`
 - [OffsetBias: Leveraging Debiased Data for Tuning Evaluators](https://github.com/ncsoft/offsetbias) `Python`
 - [opik](https://github.com/comet-ml/opik) `Comet` `Python`
+- [Paired Eval Ledger](https://github.com/vova12345678910/paired-eval-ledger) `Python`
 - [Petri](https://github.com/safety-research/petri) `Python`
 - [Phare LLM Benchmark](https://phare.giskard.ai) `Python` `Giskard AI`
 - [Phoenix](https://github.com/Arize-ai/phoenix) `Arize AI` `Python`
@@ -1163,6 +1175,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [Selene Mini](https://github.com/atla-ai/selene-mini) `Python` `Atla`
 - [simple evals](https://github.com/openai/simple-evals) `Python` `OpenAI`
 - [SnitchBench](https://github.com/t3dotgg/SnitchBench) `Python`
+- [StudyArena](https://studyarena.com) - Public model rankings based on student votes in blind comparisons of answers to study questions.
 - [StrongREJECT jailbreak benchmark](https://github.com/dsbowen/strong_reject) `Python`
 - [SWE-bench Verified](https://www.swebench.com/verified.html) `Python`
 - [TealTiger](https://github.com/agentguard-ai/tealtiger) `Python` `TypeScript`
@@ -1226,6 +1239,7 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 - [Glaze](https://glaze.cs.uchicago.edu) `University of Chicago` `Tool`
 - [Ghost Font](https://www.mixfont.com/ghost-font) `Font`
 - [Nightshade](https://nightshade.cs.uchicago.edu) `University of Chicago` `Tool`
+- [pissoffAI](https://pissoffai.com) `Tool`
 - [Shieldfont](https://shieldfont.org)
 
 ### Policy as Code
@@ -1322,6 +1336,7 @@ For consumers:
 - [CodeCarbon](https://github.com/mlco2/codecarbon) [Website](https://codecarbon.io) `Python`
 - [Computer Progress](https://www.computerprogress.com)
 - [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) `Python`
+- [Green AI Guide procurement criteria builder](https://greenai.guide/tools/ai-procurement/)
 - [Green Algorithms](https://www.green-algorithms.org)
 - [Impact Framework](https://if.greensoftware.foundation) `API`
 - [ML CO2 IMPACT](https://mlco2.github.io/impact/)
@@ -1377,4 +1392,4 @@ Curto, J., et al. "Awesome Responsible Artificial Intelligence." GitHub. Last mo
 
 **MLA (Modern Language Association) 9th Edition**
 
-Curto, J., et al. "Awesome Responsible Artificial Intelligence". *GitHub*, 2026, https://github.com/AthenaCore/AwesomeResponsibleAI. Accessed 04 Nov 2026.
+Curto, J., et al. "Awesome Responsible Artificial Intelligence". *GitHub*, 2026, https://github.com/AthenaCore/AwesomeResponsibleAI. Accessed 09 Dec 2026.
