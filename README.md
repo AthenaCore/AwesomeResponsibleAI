@@ -1283,6 +1283,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 
 ### Safety
 
+- [abstainkit](https://github.com/freeknowledge2/abstainkit) `Python`
 - [Adversarial Robustness Toolbox (ART)](https://github.com/Trusted-AI/adversarial-robustness-toolbox) `Python`
 - [Autoguardrails](https://github.com/SantanderAI/autoguardrails) `Python` `Santander`
 - [AIxploit](https://github.com/AINTRUST-AI/aixploit) `Python`
