@@ -1297,6 +1297,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) `Python` `Amazon`
 - [Qwen3Guard](https://github.com/QwenLM/Qwen3Guard) `Python` `Alibaba`
 - [RAXE](https://github.com/raxe-ai/raxe-ce) `Python`
+- [regf-guard](https://github.com/bradyuan/regf-guard) `Python`
 - [Safety CLI](https://github.com/pyupio/safety) `Python`
 - [Snyk Agent Scan](https://github.com/snyk/agent-scan) `Python`
 - [Vigil](https://github.com/deadbits/vigil-llm)
