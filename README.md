@@ -885,6 +885,7 @@ This subsection includes dedicated platforms, tools, and control planes for gove
 Licensing AI models adds new layers of complexity beyond what traditional software licenses manage. Models may have separate licenses for: (1) The code used to train the model, (2) The model weights after training, (3) The datasets used during training, and (4) The outputs generated when users interact with the model.
 
 - [https://www.licenses.ai](https://www.licenses.ai)
+- [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) — seven source-available No-Claude licenses with copyleft or attribution terms (PerryLink GPLNC-1.0, AGPLNC-1.0, GPL2NC-1.0, MPLNC-1.0, LGPLNC-1.0, EUPLNC-1.0, BYNC-1.0; `LicenseRef-PerryLink-*`; not OSI/FSF-approved).
 
 ### Audit
 
