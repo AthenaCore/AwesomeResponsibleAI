@@ -1201,6 +1201,7 @@ Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ
 ### LLM Regulation Compliance
 
 - [COMPL-AI](https://compl-ai.org) `Python` `ETH Zurich` `Insait` `LaticeFlow AI`
+- [regllm](https://github.com/esploro-group/regllm) `Python`
 - [Tunix](https://github.com/google/tunix) `Python` `Google`
 
 ### Performance (& Automated ML)
