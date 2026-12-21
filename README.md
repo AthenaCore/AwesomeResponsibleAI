@@ -1305,6 +1305,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 
 ### Security
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) `Go` `Trustabl`
 - [Counterfit](https://github.com/Azure/counterfit/) `Python` `Microsoft`
 - [detect-secrets](https://github.com/Yelp/detect-secrets) `Python`
 - [Modelscan](https://github.com/protectai/modelscan) `Python`
