@@ -193,8 +193,8 @@ This section features a curated selection of books.
 - Kamath, U. et al. (2023) **Applied Causal Inference** [Book](https://appliedcausalinference.github.io/aci_book/)
 - Matloff, N et al. (2204) **Data Science Looks at Discrimination** [Book](https://htmlpreview.github.io/?https://github.com/matloff/dsldBook/blob/main/_book/index.html) `Fairness` `R`
 - Molnar, C. (2020). **Interpretable Machine Learning**. Lulu.com. [Book](https://christophm.github.io/interpretable-ml-book/) `Explainability` `Interpretability` `Transparency` `R`
-- Tegomoh, B. (2025). The Biosecurity Handbook: Biological Security in the AI Era. [Book](biosecurityhandbook.com)
-- Tegomoh, B. (2025). The Public Health AI Handbook: Evaluating AI Tools for Public Health Practice. [Book](publichealthaihandbook.com)
+- Tegomoh, B. (2025). The Biosecurity Handbook: Biological Security in the AI Era. [Book](https://biosecurityhandbook.com)
+- Tegomoh, B. (2025). The Public Health AI Handbook: Evaluating AI Tools for Public Health Practice. [Book](https://publichealthaihandbook.com)
 - Vizquez, S. & Kubersky, W. (2025) **The Little Book of ML Metrics**. [Book](https://github.com/NannyML/The-Little-Book-of-ML-Metrics) `ML Evaluation`
 
 ### Commercial / Propietary / Closed Access
@@ -421,7 +421,7 @@ This section features a curated selection of newsletters that keep you informed 
 - [AI Safety Newsletter](https://newsletter.safe.ai) `Center for AI Safety`
 - [AI Snake Oil](https://www.aisnakeoil.com)
 - [Audaria](https://audaria.fr)
-- [Import AI](importai.substack.com)
+- [Import AI](https://importai.substack.com)
 - [Marcus on AI](https://garymarcus.substack.com)
 - [ML Safety Newsletter](https://newsletter.mlsafety.org)
 - [Navigating AI Risks](https://www.navigatingrisks.ai)
@@ -439,7 +439,7 @@ This section features a curated selection of Responsible AI principles adopted b
 | Company      | Document | Year |
 | ------------- | ------------- | ------------- |
 | Allianz | [Principles for a responsible usage of AI](https://www.allianz.com/en/about-us/strategy-values/data-ethics-and-responsible-ai.html) | 2022 |
-| Capgemini | [Code of Ethics]([https://ethical.institute/principles.html](https://www.capgemini.com/about-us/management-and-governance/policies/code-of-ethics-for-ai/)) | 2024 |
+| Capgemini | [Code of Ethics](https://www.capgemini.com/about-us/management-and-governance/policies/code-of-ethics-for-ai/) | 2024 |
 | Deutsche Telekom | [Guidelines for Artificial Intelligence](https://www.telekom.com/en/company/digital-responsibility/details/artificial-intelligence-ai-guideline-524366) | 2018 |
 | European Commission | [Guidelines for Trustworthy AI](https://www.europarl.europa.eu/cmsdata/196377/AI%20HLEG_Ethics%20Guidelines%20for%20Trustworthy%20AI.pdf) | 2019 |
 | Future of Life Institute | [Asilomar AI principles](https://futureoflife.org/open-letter/ai-principles/) | 2017 |
