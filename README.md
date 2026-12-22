@@ -930,6 +930,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 ### Disclosure
 
 - [Open Ethics Label](https://openethics.ai/label/)
+- [SpokesX AI Video Disclosure Compliance Checklist](https://www.spokesx.com/tools/ai-video-disclosure-compliance-checklist) `Tool`
 
 ### Drift
 
