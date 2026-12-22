@@ -276,6 +276,7 @@ This section features a curated selection of data sets.
 - [Agency AI Policy Library](https://bigpipe.agency/agency-ai-policies) `CC BY 4.0`
 - [AI Obligations Registry](https://aibusinesscore.com/en/registry) `CC BY 4.0`
 - [Australian SMB AI Automation & Privacy Act APP 1.7-1.9 Benchmark (2026)](https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026) `CC BY 4.0`
+- [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) `CC BY 4.0`
 
 If you are looking for public data sets for your project, this is a [curated collection](https://github.com/awesomedata/awesome-public-datasets).
 
