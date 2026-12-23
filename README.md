@@ -949,6 +949,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 - [EuConform](https://euconform.eu) `Python`
 - [eu-ai-act-checklist](https://github.com/GatisOzols/eu-ai-act-checklist) `Markdown` `Python` `JSON`
 - [MedTech AI Act Navigator](https://harishindl.github.io/medtech-ai-act-navigator/) `JavaScript`
+- [Oversia AI Act Check](https://oversia.ai/check) `Web` `MCP`
 - [YRproject](https://yrproject.nl)
 
 ### Fairness
