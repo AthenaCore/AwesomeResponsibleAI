@@ -862,6 +862,7 @@ This subsection includes dedicated platforms, tools, and control planes for gove
 
 - [AAES](https://aaes.dev) `AAES` - Governance layer for enterprise AI agents: identity, human approvals, budgets, and sealed, offline-verifiable action records.
 - [Agent Governance Toolkit (AGT)](https://github.com/microsoft/agent-governance-toolkit) `Microsoft`
+- [AgentKeyRoute](https://agentkeyroute.com) `AgentKeyRoute` - Commercial AI governance gateway (free plan) that applies policy to model requests and MCP tool calls from agents and apps, redacts secrets and personal data, holds risky tool calls for human approval, and keeps a tamper-evident audit log.
 - [Coral Server](https://github.com/Coral-Protocol/coral-server) `CoralOS`
 - [Context Forge](https://github.com/IBM/mcp-context-forge) `IBM`
 - [Cordum](https://github.com/cordum-io/cordum) `Cordum IO`
