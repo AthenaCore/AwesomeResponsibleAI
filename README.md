@@ -1069,6 +1069,7 @@ New approaches are emerging to established protocol or methodology for conductin
 Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.github.io/prep-eval/) or [Evals-Consensus](https://evals-consensus.ai).
 
 - [AbsenceBench](https://github.com/harvey-fin/absence-bench) `Python`
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) `MIT` `CC0-1.0` — Source-audited catalog, zero-dependency Node CLI, and [Hugging Face Explorer Space](https://huggingface.co/spaces/Sophon-LLC/voice-agent-benchmark-explorer) mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks ([Zenodo DOI 10.5281/zenodo.25570051](https://zenodo.org/records/25570051)).
 - [AgentLeak: A Benchmark for Internal-Channel Privacy Leakage in Multi-Agent LLM Systems](https://github.com/yagobski/agentleak) `Python` [IEEE Access](https://doi.org/10.1109/ACCESS.2026.3704541)
 - [AIluminate](https://mlcommons.org/ailuminate/)
 - [AI Wellbeing](https://www.ai-wellbeing.org) `CAIS`
@@ -1256,6 +1257,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 ### Privacy
 
 - [BackPACK](https://toiaydcdyywlhzvlob.github.io/backpack) `Python`
+- [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) `MIT` — Zero-upload browser diagnostic and [25-fixture open-source CLI suite](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) for auditing PDFs locally for fake black-box redactions, exposed Info/XMP metadata, and incremental save leaks.
 - [diffpriv](https://github.com/brubinstein/diffpriv) `R`
 - [Diffprivlib](https://github.com/IBM/differential-privacy-library) `Python` `IBM`
 - [Discrete Gaussian for Differential Privacy](https://github.com/IBM/discrete-gaussian-differential-privacy) `Python` `IBM`
