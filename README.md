@@ -1360,6 +1360,7 @@ For consumers:
 - [C2PA](https://c2pa.org)
 - [declaude](https://declaude.org)
 - [MarkLLM: An Open-Source Toolkit for LLM Watermarking](https://github.com/thu-bpm/markllm) `Python`
+- [SocialMedia GPTHalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf) `Python`
 - [SynthID Text](https://github.com/google-deepmind/synthid-text) `Python` `Google`
 - [Watermarks Remover](https://github.com/guillaumemeyer/watermarks-remover)
 
