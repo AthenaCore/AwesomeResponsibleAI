@@ -874,6 +874,7 @@ This subsection includes dedicated platforms, tools, and control planes for gove
 - [ScopeBlind protect-mcp](https://github.com/ScopeBlind/scopeblind-gateway) `ScopeBlind`
 - [TrinityGuard](https://github.com/AI45Lab/TrinityGuard) `Shanghai Artificial Intelligence Laboratory` `AI45 Lab`
 - [Verifywise](https://github.com/verifywise-ai/verifywise) `VerifyWise`
+- [MartLLM](https://github.com/AL-Global-Org/martllm-mcp-local) `MartLLM` - MCP server and gateway that prints the price of a media job and refuses the call above a ceiling, so an agent session cannot overspend.
 - [Venturalitica SDK](https://github.com/Venturalitica/venturalitica-sdk)
 
 ### AI Alignment
