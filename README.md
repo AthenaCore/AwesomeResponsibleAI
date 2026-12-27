@@ -82,6 +82,7 @@ AI is a transformative and dual-side technology prone to reshape industries, yet
 ### Challenges
 
 - D'Amour, A. et al. (2022). **Underspecification presents challenges for credibility in modern machine learning**. Journal of Machine Learning Research, 23(226), 1-61. [Article](https://arxiv.org/abs/2011.03395) `Google`
+- Kim, J. et al. (2026). **Content Creation with Generative AI: How Do Content Creators Responsibly Use Generative AI Tools?** Proceedings of the ACM on Human-Computer Interaction, 10(CSCW). [Article](https://doi.org/10.1145/3788080)
 
 ### Drift
 
