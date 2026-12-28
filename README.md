@@ -1097,6 +1097,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [DeepEval](https://github.com/confident-ai/deepeval) `Python`
 - [DeepSWE](https://github.com/datacurve-ai/deep-swe) `Python`
 - [DELEGATE-52](https://github.com/microsoft/DELEGATE52) `Python` `Microsoft` Paper [LLMs Corrupt Your Documents When You Delegate](https://arxiv.org/abs/2604.15597)
+- [DTS Robot Jailbreak Index](https://digitaltwinsecurity.ai/robot-jailbreak-index/) `Digital Twin Security` [Report](https://doi.org/10.5281/zenodo.25700302)
 - [EdgeBench](https://edge-bench.org) `Python` `ByteDance Seed`
 - [evals](https://github.com/openai/evals) `Python` `OpenAI`
 - [EvalScope](https://github.com/modelscope/evalscope) `Python`
