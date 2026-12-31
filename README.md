@@ -1151,6 +1151,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [NYU CFT Bench](https://nyu-llm-ctf.github.io/) `Python`
 - [Langchain](https://docs.smith.langchain.com) [Evaluations](https://docs.smith.langchain.com/evaluation) `Python`
 - [Langfuse](https://github.com/langfuse/langfuse) [Scores](https://langfuse.com/docs/scores/overview) `Python`
+- [LangWatch](https://github.com/langwatch/langwatch) [Evaluations](https://langwatch.ai/docs/evaluations/overview) `Python` `TypeScript`
 - [LightEval](https://github.com/huggingface/lighteval) `HuggingFace` `Python`
 - [LiveBench: A Challenging, Contamination-Free LLM Benchmark](https://livebench.ai) `Contamination free`
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) `Python`
