@@ -929,6 +929,7 @@ Licensing AI models adds new layers of complexity beyond what traditional softwa
 
 ### Disclosure
 
+- [AssistLedger](https://github.com/forrestsweet/assistledger) `Python` - Deterministic ledger, browser scanner, and read-only GitHub Action for recording and verifying explicit AI-assistance disclosures in Git history. It checks declared provenance and does not detect AI use.
 - [Open Ethics Label](https://openethics.ai/label/)
 
 ### Drift
