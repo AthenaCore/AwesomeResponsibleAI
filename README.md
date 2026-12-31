@@ -1195,6 +1195,7 @@ Pre-registration and REporting Protocol for AI Evaluations](https://prep-eval.gi
 - [Werewolf Social Bench](https://werewolf.foaster.ai)
 - [WindowsAgentArena](https://github.com/microsoft/windowsagentarena) `Python` `Microsoft`
 - [XEvalAD](https://github.com/SabaFathi/XEvalAD) `Python`
+- [AI Behavior Cartography](https://github.com/neomundi-io/ai-behavior-cartography) - Publishes a reproducible TruthfulQA study with pseudonymous model profiles and two judges.
 
 Additional benchmarks can be found [here](https://airtable.com/app83SBBFk9WO25hJ/shrSs3bXSx2bBDrso/tblNpnE4pzBnaC5lT?viewControls=on), the [AI Benchmarking Hub](https://epoch.ai/benchmarks) (from Epoch) compares the latest frontier AI models against each other, the [CAIS AI Dashboard](https://dashboard.safe.ai/#safety) (from the Center for AI Safety) provides their latest benchmarks (text, vision, safety and automation), and you can learn about prompt evaluations [here](https://github.com/anthropics/courses/blob/master/prompt_evaluations/README.md) (by Anthropic).
 
