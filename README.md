@@ -1307,6 +1307,7 @@ Language-level tools for expressing, validating, and enforcing authorization pol
 
 - [Counterfit](https://github.com/Azure/counterfit/) `Python` `Microsoft`
 - [detect-secrets](https://github.com/Yelp/detect-secrets) `Python`
+- [FarSec Agent X-Ray](https://farsec.com.pk/agent-xray.html) `Browser` `FarSec Cyber Security` - Checks an AI agent's MCP configuration for exposed secrets, over-broad access and data-leak paths.
 - [Modelscan](https://github.com/protectai/modelscan) `Python`
 - [NB Defense](https://nbdefense.ai) `Python`
 - [PyRIT](https://github.com/Azure/PyRIT) `Python` `Microsoft`
